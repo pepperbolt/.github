@@ -1,0 +1,26 @@
+name: ✨ Fonctionnalité
+description: Une nouvelle fonctionnalité à développer
+title: "[Feature] "
+type: Feature
+body:
+  - type: textarea
+    attributes:
+      label: Objectif
+      description: Pour qui, et pourquoi ?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Description
+  - type: textarea
+    attributes:
+      label: Critères de validation
+      value: |
+        - [ ] 
+        - [ ] 
+  - type: dropdown
+    attributes:
+      label: Prévu au devis ?
+      options: ["Oui", "Non (hors devis)", "À vérifier"]
+    validations:
+      required: true
