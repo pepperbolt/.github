@@ -1,0 +1,28 @@
+name: 💬 Retour client
+description: Un retour ou une demande du client
+title: "[Retour] "
+type: Retour client
+labels: ["à-valider"]
+body:
+  - type: dropdown
+    attributes:
+      label: Source
+      options: [Email, Appel, Visio, Réunion]
+  - type: input
+    attributes:
+      label: Page ou écran concerné
+  - type: textarea
+    attributes:
+      label: Message du client
+      description: Copie-colle le retour tel quel
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Dans le périmètre du devis ?
+      options: ["Oui", "Non (hors devis)", "À vérifier"]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Captures / pièces jointes
